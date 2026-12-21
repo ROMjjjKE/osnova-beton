@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://osnova-beton.by/sitemap.xml
